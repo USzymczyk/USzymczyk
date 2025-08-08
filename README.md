@@ -1,9 +1,9 @@
-# ☕︎ Urshula's Portfolio
+# ☕︎ Urshula Szymczyk
 **`♢ Civil Engineer student ♦ Digital art hobbyist ♢ Self-learning coder`** 
 
    [![notext.gif](https://i.postimg.cc/HktMMLKy/notext.gif)](https://postimg.cc/MnvX2zz6) 
 
-This portfolio is solely used for my own personal projects and documentation. Feel free to have a look around. 
+Just a student getting by on coffee and stubborness.
 
 ---
 
@@ -26,7 +26,7 @@ This portfolio is solely used for my own personal projects and documentation. Fe
 <br />
 
 
-## ♟ Projects list
+## ♟ Portfolio projects list
 
 **◩ The CUBE project**
 
@@ -36,3 +36,8 @@ Filename `program_rzutowanie.cpp`
 What is this? `This is a C++ program written using OpenGL that renders a rotating 3D cube. It contains basic functions such as zooming in and out, dragging the cube around, changing colour, resizing and rotating the cube.`
 
 <br />
+
+
+**◩ Finding the meaning of life WIP**
+
+...
